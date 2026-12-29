@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/HandGestureController) · [Issues](https://github.com/NJ108-cell/HandGestureController/issues) · [Commits](https://github.com/NJ108-cell/HandGestureController/commits/master) · [Releases](https://github.com/NJ108-cell/HandGestureController/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>CAMERA INPUT</strong><br>Hand landmarks</td><td align="center"><strong>GESTURE ROUTER</strong><br>Mode selection</td><td align="right"><strong>DESKTOP OUTPUT</strong><br>Cursor / scroll / audio</td></tr><tr><td colspan="3"><code>TRACK</code> → <code>INTERPRET</code> → <code>CONTROL</code></td></tr></table>
+
+<details><summary>Open the gesture-control map</summary>
+
+[Capabilities](#core-capabilities) · [Feature modes](#feature-breakdown) · [Project structure](#project-structure)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Use the supported hand gestures described in the detailed documentation to contr
 
 ## Detailed documentation
 
-## 🧩 Overview
+##  Overview
 
 **AI Virtual Hand Gesture Controller** is a real-time gesture recognition system that lets you control your computer using only your hand in front of a webcam. It uses **OpenCV**, **MediaPipe**, and **PyAutoGUI** to translate natural finger positions into system actions like cursor movement, clicks, scrolling, and volume control.
 
@@ -47,18 +54,18 @@ The goal is to showcase **AI-driven human–computer interaction** with a smooth
 
 ---
 
-## 🧠 Core Capabilities
+##  Core Capabilities
 
-- 🖱️ **Cursor movement** using your index finger.
-- 👆 **Left & Right clicks** using pinch gestures.
-- 📜 **Smooth scrolling** using vertical two-finger gestures.
-- 🔊 **Volume control** using the distance between fingers (Windows, via Pycaw).
-- 🎛️ **Mode-specific behavior** for navigation, scrolling, and audio control.
-- 📉 **FPS overlay** to monitor real-time performance.
+-  **Cursor movement** using your index finger.
+-  **Left & Right clicks** using pinch gestures.
+-  **Smooth scrolling** using vertical two-finger gestures.
+-  **Volume control** using the distance between fingers (Windows, via Pycaw).
+-  **Mode-specific behavior** for navigation, scrolling, and audio control.
+-  **FPS overlay** to monitor real-time performance.
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 | Component           | Technology          |
 |--------------------|---------------------|
@@ -71,7 +78,7 @@ The goal is to showcase **AI-driven human–computer interaction** with a smooth
 
 ---
 
-## 🧱 Project Structure
+##  Project Structure
 
 ```bash
 Hand-Gesture-Controller/
@@ -82,32 +89,32 @@ Hand-Gesture-Controller/
 
 ---
 
-## 🧠 Feature Breakdown
+##  Feature Breakdown
 
-### ✅ Real-Time Hand Tracking
+###  Real-Time Hand Tracking
 - Uses **MediaPipe Hands** to detect 21 key landmarks.  
 - Tracks up to **one hand** with configurable detection and tracking confidence.  
 - Draws connections for clear visual feedback.
 
-### ✅ Cursor Control Mode
+###  Cursor Control Mode
 - Move the mouse pointer using the **index finger tip**.  
 - Coordinate mapping from camera space → screen space.  
 - **Smoothing / interpolation** reduces jitter for a stable 2D cursor animation.  
 - **Left click** with thumb–index pinch.  
 - **Right click** with thumb–pinky pinch (configurable).
 
-### ✅ Volume Control Mode (Windows)
+###  Volume Control Mode (Windows)
 - Uses **thumb–index distance** as a volume slider.  
 - Mapped to system audio range with interpolation.  
 - Visual volume bar overlay for feedback.  
 - Powered by **Pycaw** and **comtypes**.
 
-### ✅ Scroll Mode
+###  Scroll Mode
 - Two-finger vertical movement = scroll gesture.  
 - Scroll direction (up/down) detected from relative finger movement.  
 - Scroll “readiness” logic to avoid accidental scrolling.
 
-### ✅ Performance Overlay
+###  Performance Overlay
 - FPS display rendered on the frame.  
 - Tunable detection and tracking confidence.  
 - Adjustable smoothing factor for motion.
@@ -120,35 +127,35 @@ Hand-Gesture-Controller/
 |---------------------------|------------------|
 | ✊ All fingers closed      | Neutral / Idle   |
 | ☝ Index finger up         | Scroll Mode      |
-| 👍 Thumb + Index up       | Volume Mode      |
+|  Thumb + Index up       | Volume Mode      |
 | ✋ All fingers open        | Cursor Mode      |
-| 🤏 Thumb pinch            | Left Click       |
-| 🤏 Pinky pinch            | Right Click      |
+|  Thumb pinch            | Left Click       |
+|  Pinky pinch            | Right Click      |
 
 > These gestures can be extended or customized in `main.py`.
 
 ---
 
-## ⚙️ Installation Guide
+## ⚙ Installation Guide
 
-### 1️⃣ Clone the Repository
+### 1 Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/hand-gesture-controller.git
 cd hand-gesture-controller
 ```
 
-### 2️⃣ Install Dependencies
+### 2 Install Dependencies
 
 ```bash
 pip install opencv-python mediapipe numpy pyautogui pycaw comtypes
 ```
 
-> ⚠️ **Note:** Pycaw-based volume control works only on **Windows**.
+> ⚠ **Note:** Pycaw-based volume control works only on **Windows**.
 
 ---
 
-## ▶️ How to Run
+## ▶ How to Run
 
 ```bash
 python main.py
@@ -160,7 +167,7 @@ python main.py
 
 ---
 
-## 🎯 How It Works (High Level)
+##  How It Works (High Level)
 
 1. **Hand Detection**
    - Capture frame → convert to RGB.  
@@ -185,7 +192,7 @@ python main.py
 
 ---
 
-## 📈 Performance Tuning
+##  Performance Tuning
 
 - **Detection confidence**: adjust for more stable or more sensitive detection.  
 - **Tracking confidence**: tune for robustness vs responsiveness.  
@@ -194,7 +201,7 @@ python main.py
 
 ---
 
-## 🖥 System Requirements
+##  System Requirements
 
 - **OS**: Windows (for full feature set, especially volume control).  
 - **Hardware**:  
@@ -206,7 +213,7 @@ python main.py
 
 ---
 
-## 🔐 Limitations
+##  Limitations
 
 - Works best with **a single hand** visible in the frame.  
 - Volume control currently **Windows-only** (Pycaw).  
@@ -215,7 +222,7 @@ python main.py
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
 - Multi-hand support and multi-user modes.  
 - GUI interface for configuration and gesture visualization.  
@@ -226,7 +233,7 @@ python main.py
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome.
 
@@ -244,7 +251,7 @@ git push origin feature/add-custom-gesture
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Developed using **OpenCV** and **MediaPipe** to demonstrate real-time **AI-based human–computer interaction** through hand gestures and 2D motion control.
 
