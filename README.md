@@ -1,20 +1,43 @@
-<div align="center">
+# Hand Gesture Controller
 
-# 🖐️ AI Virtual Hand Gesture Controller  
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/HandGestureController?style=flat-square)](https://github.com/NJ108-cell/HandGestureController/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/HandGestureController?style=flat-square&branch=master)](https://github.com/NJ108-cell/HandGestureController/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/HandGestureController?style=flat-square)](https://github.com/NJ108-cell/HandGestureController)
 
-### Control your computer with 2D-animated hand gestures — no mouse, no keyboard, just motion.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/HandGestureController) · [Issues](https://github.com/NJ108-cell/HandGestureController/issues) · [Commits](https://github.com/NJ108-cell/HandGestureController/commits/master) · [Releases](https://github.com/NJ108-cell/HandGestureController/releases)
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-Real--Time%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand%20Tracking-EF5B25?style=for-the-badge)
-![PyAutoGUI](https://img.shields.io/badge/System-Control-222222?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Desktop-16a34a?style=for-the-badge)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-<br/>
+## Overview
 
-</div>
+HandGestureController uses webcam-based hand tracking to control desktop interactions.  
+The documented capabilities include cursor movement, scrolling, clicks, and Windows volume controls.  
+It is implemented in Python with OpenCV and MediaPipe.  
 
----
+## Features
+
+- Track hand gestures through a webcam.
+- Control cursor movement, scrolling, and mouse actions.
+- Switch gesture modes and control Windows volume.
+
+## Technology stack
+
+- **Languages / implementation:** Python.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Install the documented Python dependencies and run the application as described below.
+
+## Usage
+
+Use the supported hand gestures described in the detailed documentation to control desktop actions.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🧩 Overview
 
